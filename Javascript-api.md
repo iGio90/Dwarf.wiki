@@ -65,6 +65,4 @@ restart the application without detaching the process. (works only on Android)
 ---
 ### api.setData(key, value)
 
-```
 [check the usage here](https://github.com/iGio90/Dwarf/wiki/Using-the-data-panel) 
-```
