@@ -1,6 +1,13 @@
 Dwarf exposes a set of public javascript api through the object ``api``. Most of those api are just wrappers of frida api which handle exceptions or prepare the results. There are indeed some useful api which could be used as shortcuts or as needed.
 
 ---
+### api.findExport(export, module)
+
+```
+shortcut of frida api Module.findExportByName with the advantage to accept only 1 argument.
+if only export is provided, default module will be 'libc' on android and 'libSystem.b.dylib' for ios
+```
+---
 ### api.getAddressTs(ptr);
 
 ```
@@ -15,12 +22,6 @@ First one representing the type of the data:
 2: int
 -1: error
 Second one is the data
-```
----
-### api.javaBacktrace()
-
-```
-A shortcut for java backtrace
 ```
 ---
 ### api.hookJava(what)
@@ -43,6 +44,12 @@ a shortcut to frida api Interceptor.attach()
 hook a module before initialization. (works only on Android)
 
 moduleName: the name of the module
+```
+---
+### api.javaBacktrace()
+
+```
+A shortcut for java backtrace
 ```
 ---
 ### api.nativeBacktrace()
