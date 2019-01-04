@@ -1,7 +1,7 @@
 The data panel is an additional ui component which you can use to store data to display.
 
 By using the javascript api ``api.setData(key, value)``, you can send some data to the ui to be displayed.
-The panel can be accessed through the top menu **UI->data**.
+The panel can be accessed through the top menu **View->Data**.
 
 Some usage cases:
 
