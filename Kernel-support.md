@@ -25,12 +25,6 @@ elevate to root the process calling this api
 check if ftrace is enabled (supported) 
 ```
 ---
-### kernel.ftrace.isTracing()
-
-```
-check if ftrace is currently tracing
-```
----
 ### kernel.ftrace.options()
 
 ```
@@ -71,5 +65,9 @@ set the kernel flag which start and stop the tracer
 ```
 return the list of available tracers
 ```
+---
+### kernel.ftrace.tracing()
 
-
+```
+check if ftrace is currently tracing
+```
