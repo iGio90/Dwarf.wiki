@@ -7,6 +7,7 @@
 * Capstone engine - disassembler
 * Keystone engine - assembler
 * Unicorn engine - emulator
+* Dwarf lkm - kernel space
 
 ## Setup and run ##
 * Make sure frida server is installed and running on the device
