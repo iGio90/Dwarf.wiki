@@ -18,3 +18,7 @@ During the debugging session you are free to add hooks on both java and native l
 * memory and asm views with ability to write bytes, text and instructions (capstone + keystone)
 * android can hook module initialization, iOS still need a solution
 * ability to set condition and javascript logic for each hook
+* disasm and assembler by capstone/keystone engines
+* JVM explorer
+* Kernel space syscall tracing with ftrace (require dwarf LKM)
+* and much more...
