@@ -1,6 +1,6 @@
 ## How it works
 
-* In the home app window you can pick an app to spawn or a process to attach by double clicking an item in the list
+* In the home app window you can pick an app to spawn or a process to attach by double clicking an item in the list (eventually, you can spawn and attach dwarf straight to a proc by using ``python3 dwarf.py -p package``)
 * An editor will appear which accept javascript code with both frida and dwarf api. This script will be executed right after injection
 * On Android, the target application will break in android.app.Application.onCrate to allow more operations. iOS still need a solution.
 
