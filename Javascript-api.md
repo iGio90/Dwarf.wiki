@@ -1,4 +1,4 @@
-Dwarf exposes a set of public javascript api through various objects. Those, can be used on any of your script injected by Dwarf.
+Dwarf exposes a set of public javascript api through various objects. Those, can be used on any of your script injected by Dwarf or in the javascript console (as well as all other frida apis).
 
 - [api](#api)
 	- [addWatcher](#addWatcher)
