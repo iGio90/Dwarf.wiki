@@ -47,6 +47,11 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 		- [tracing](#)
 	- [lookupSymbol](#lookupSymbol)
 	- [root](#root)
+- [Interceptor](#Interceptor)
+	- [attach](#attach)
+- [Thread](#Thread)
+	- [new](#new)
+
 
 # api
 > api class is designed to expose mainly short hands wrappers of frida api and functions to exchange data with the ui (aka user input)
@@ -262,3 +267,32 @@ kernel.root();
 
 > elevate the calling process to root
 
+# Interceptor
+> all functions and apis from frida Interceptor are available
+
+## attach
+```javascript
+Interceptor.attach(targetPtr, function() {
+    // execute logic here
+    // dwarf will break the thread and output the content in the ui unless an integer < 0 is returned
+    // the same can be applied to onLoads hooks
+
+    api.setData('hit ' + n_hits, 'content');
+    n_hits += 1;
+
+    // don't break or sleep
+    return -1;
+});
+```
+
+# Thread
+> all functions and apis from frida Thread are available
+
+## new
+```javascript
+Thread.new(function() {
+    // do stuffs
+});
+```
+
+> spawn a new thread using posix C api pthread_create
