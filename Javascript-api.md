@@ -8,6 +8,9 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 	- [hookOnLoad](#hookOnLoad)
 	- [javaBacktrace](#javaBacktrace)
 	- [nativeBacktrace](#nativeBacktrace)
+	- [release](#release)
+	- [restart](#restart)
+	- [setData](#setData)
 
 # Api
 ## findExport
@@ -68,20 +71,24 @@ api.javaBacktrace();
 api.nativeBacktrace();
 ```
 
-> A shortcut for native backtrace
-
-### api.release()
-
+## release
+```javascript
+api.release();
+api.release(1274);
 ```
-resume the application execution
-```
----
-### api.restart()
 
-```
-restart the application without detaching the process. (works only on Android)
-```
----
-### api.setData(key, value)
+> Release a thread id and resume execution. (basically, unpause the thread after an hook is hit) Release all of them if no arg is specified
 
-[check the usage here](https://github.com/iGio90/Dwarf/wiki/Using-the-data-panel) 
+## restart
+```javascript
+api.restart();
+```
+
+> Restart the application from main. This logic is only built for Android at the moment
+
+## setData
+```javascript
+api.setData(key, value);
+```
+
+> An api suggested by a friend to send data straight to the UI. You can check an example usage [here](https://github.com/iGio90/Dwarf/wiki/Using-the-data-panel) 
