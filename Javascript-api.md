@@ -3,6 +3,8 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 - [api](#api)
 	- [addWatcher](#addWathcer)
 	- [deleteHook](#deleteHook)
+	- [enumerateJavaClasses](#enumerateJavaClasses)
+	- [enumerateJavaMethods](#enumerateJavaMethods)
 	- [findExport](#findExport)
 	- [getAddressTs](#getAddressTs)
 	- [hookJava](#hookJava)
@@ -29,9 +31,23 @@ api.deleteHook(key);
 
 > Javascript api to remove an hook by key. Could be a pointer if the hook is native, a module if it's OnLoad or a string pointer or a string java class method etc
 
+## enumerateJavaClasses
+```javascript
+api.enumerateJavaClasses();
+```
+
+> Start enumeration of java classes async and send data to the ui
+
+## enumerateJavaMethods
+```javascript
+api.enumerateJavaMethods();
+```
+
+> Start enumeration of java methods async and send data to the ui
+
 ## findExport
 ```javascript
-api.findExport('target_function', 'target_module.so')
+api.findExport('target_function', 'target_module.so');
 ```
 
 > shortcut of frida api Module.findExportByName with the advantage to accept only 1 argument. if module is not set, default will be 'libc' on android and 'libSystem.b.dylib' for ios
