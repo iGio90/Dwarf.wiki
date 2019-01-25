@@ -182,7 +182,8 @@ var buf = fs.allocateRw(1024);
 #### fputs
 #### getline
 #### popen
-#### pclose
+##### pclose
+
 ```javascript
 // real example from base library
 // both accept path and perm as string in params
