@@ -2,7 +2,7 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 
 - [api](#api)
 	- [findExport](#findExport)
-        - [getAddressTs](#getAddressTs)
+	- [getAddressTs](#getAddressTs)
 
 # Api
 ## findExport
