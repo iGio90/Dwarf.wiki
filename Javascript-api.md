@@ -175,13 +175,13 @@ var buf = fs.allocateRw(1024);
 
 > allocate memory in the heap with read and write perm
 
-#### fclose
-#### fgets
-#### fileno
-#### fopen
-#### fputs
-#### getline
-#### popen
+##### fclose
+##### fgets
+##### fileno
+##### fopen
+##### fputs
+##### getline
+##### popen
 ##### pclose
 
 ```javascript
