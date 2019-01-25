@@ -18,6 +18,7 @@ api.getAddressTs(ptr);
 ```
 
 > Check the data pointed by a pointer. ptr is an integer or an hexadecimal numeric string "0x1000".
+
 return an array with 2 values. 
 First one representing the type of the data:
 0: string
