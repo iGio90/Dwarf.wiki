@@ -25,6 +25,28 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 	- [readStringFromFile](#readStringFromFile)
 	- [readStringFromFp](#readStringFromFp)
 	- [writeStringToFile](#writeStringToFile)
+- [kernel](#kernel)
+	- [available](#available)
+	- [ftrace](#ftrace)
+		- [availableEvents](#)
+		- [availableFunctions](#)
+		- [enabled](#)
+		- [events](#)
+		- [filters](#)
+		- [options](#)
+		- [readTrace](#)
+		- [readTraceAsync](#)
+		- [setCurrentTracer](#)
+		- [setEvents](#)
+		- [setFilters](#)
+		- [setOption](#)
+		- [setPid](#)
+		- [setTracing](#)
+		- [tracers](#)
+		- [traceOwnPid](#)
+		- [tracing](#)
+	- [lookupSymbol](#lookupSymbol)
+	- [root](#root)
 
 # api
 > api class is designed to expose mainly short hands wrappers of frida api and functions to exchange data with the ui (aka user input)
@@ -215,3 +237,28 @@ fs.writeStringToFile("/path/to/file", "content");
 ```
 
 > write the content of arg1 in the path specified in arg0. Eventually, you can pass a third param boolean to append the content to an existing file
+
+# kernel
+> kernel class speaks with dwarf kernel module to provide some useful stuffs from the kernel space
+
+## available
+```javascript
+kernel.available();
+```
+
+> return a string indicating if the process can speak with dwarf kernel module
+
+## lookupSymbol
+```javascript
+kernel.lookupSymbol('sys_call_table');
+```
+
+> return the pointer of the symbol specified in arg0
+
+## root
+```javascript
+kernel.root();
+```
+
+> elevate the calling process to root
+
