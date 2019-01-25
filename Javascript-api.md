@@ -1,7 +1,11 @@
-Dwarf exposes a set of public javascript api through the object ``api``. Most of those api are just wrappers of frida api which handle exceptions or prepare the results. There are indeed some useful api which could be used as shortcuts or as needed.
+Dwarf exposes a set of public javascript api through various objects. Most of those api are just wrappers of frida api which handle exceptions or prepare the results. There are indeed some useful api which could be used as shortcuts or as needed.
 
+- [api](#api)
+	- [findExport](#findExport)
+
+## Api
 ---
-### api.findExport(export, module)
+### findExport(export, module)
 
 ```
 shortcut of frida api Module.findExportByName with the advantage to accept only 1 argument.
