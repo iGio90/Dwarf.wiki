@@ -1,6 +1,8 @@
 Dwarf exposes a set of public javascript api through various objects. Most of those api are just wrappers of frida api which handle exceptions or prepare the results. There are indeed some useful api which could be used as shortcuts or as needed.
 
 - [api](#api)
+	- [addWatcher](#addWathcer)
+	- [deleteHook](#deleteHook)
 	- [findExport](#findExport)
 	- [getAddressTs](#getAddressTs)
 	- [hookJava](#hookJava)
@@ -13,6 +15,20 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 	- [setData](#setData)
 
 # Api
+## addWatcher
+```javascript
+api.addWatcher(0xc4d8ff30);
+```
+
+> Add a memory watcher which will trigger dwarf ui and break the thread when a memory address got read or write
+
+## deleteHook
+```javascript
+api.deleteHook(key);
+```
+
+> Javascript api to remove an hook by key. Could be a pointer if the hook is native, a module if it's OnLoad or a string pointer or a string java class method etc
+
 ## findExport
 ```javascript
 api.findExport('target_function', 'target_module.so')
