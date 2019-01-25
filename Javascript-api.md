@@ -4,8 +4,7 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 	- [findExport](#findExport)
 
 ## Api
----
-### findExport (export, module)
+### findExport
 
 ```
 shortcut of frida api Module.findExportByName with the advantage to accept only 1 argument.
