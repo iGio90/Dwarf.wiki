@@ -2,6 +2,7 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 
 - [api](#api)
 	- [findExport](#findExport)
+        - [getAddressTs](#getAddressTs)
 
 ## Api
 ### findExport
@@ -9,14 +10,14 @@ Dwarf exposes a set of public javascript api through various objects. Most of th
 api.findExport(export, module)
 ```
 
-
 > shortcut of frida api Module.findExportByName with the advantage to accept only 1 argument. if module is not set, default will be 'libc' on android and 'libSystem.b.dylib' for ios
 
----
-### api.getAddressTs(ptr);
-
+### getAddressTs
+```javascript
+api.getAddressTs(ptr);
 ```
-Check the data pointed by a pointer
+
+> Check the data pointed by a pointer
 
 ptr: an integer or an hexadecimal numeric string "0x1000"
 
@@ -27,7 +28,7 @@ First one representing the type of the data:
 2: int
 -1: error
 Second one is the data
-```
+
 ---
 ### api.hookJava(what)
 
