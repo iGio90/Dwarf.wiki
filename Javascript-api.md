@@ -239,7 +239,7 @@ fs.writeStringToFile("/path/to/file", "content");
 > write the content of arg1 in the path specified in arg0. Eventually, you can pass a third param boolean to append the content to an existing file
 
 # kernel
-> kernel class speaks with dwarf kernel module to provide some useful stuffs from the kernel space
+> kernel class speaks with [dwarf kernel module](https://github.com/iGio90/Dwarf-LKM) to provide some useful stuffs from the kernel space
 
 ## available
 ```javascript
