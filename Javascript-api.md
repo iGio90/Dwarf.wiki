@@ -175,14 +175,14 @@ var buf = fs.allocateRw(1024);
 
 > allocate memory in the heap with read and write perm
 
-## fclose
-## fgets
-## fileno
-## fopen
-## fputs
-## getline
-## popen
-## pclose
+#### fclose
+#### fgets
+#### fileno
+#### fopen
+#### fputs
+#### getline
+#### popen
+#### pclose
 ```javascript
 // real example from base library
 // both accept path and perm as string in params
