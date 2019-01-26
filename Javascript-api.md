@@ -17,8 +17,8 @@ Dwarf exposes a set of public javascript api through various objects. Those, can
 	- [removeWatcher](#removeWatcher)
 	- [restart](#restart)
 	- [setData](#setData)
-	- [startTracer](#startTracer)
-	- [stopTracer](#stopTracer)
+	- [startNativeTracer](#startNativeTracer)
+	- [stopNativeTracer](#stopNativeTracer)
 - [fs](#fs)
 	- [allocateRw](#stopTracer)
 	- [fclose | fgets | fileno | fopen | fputs | getline | pclose | popen](#fclose)
@@ -178,16 +178,16 @@ api.setData(key, value);
 
 > An api suggested by a friend to send data straight to the UI. You can check an example usage [here](https://github.com/iGio90/Dwarf/wiki/Using-the-data-panel) 
 
-## startTracer
+## startNativeTracer
 ```javascript
-api.startTracer(4556);
+api.startNativeTracer(4556);
 ```
 
 > Start tracing the given thread id, return a boolean indicating if the tracer started. You can trace one thread at time
 
-## stopTracer
+## stopNativeTracer
 ```javascript
-api.stopTracer();
+api.stopNativeTracer();
 ```
 
 > Stop tracing the previously traced thread id
