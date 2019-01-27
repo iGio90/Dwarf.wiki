@@ -7,6 +7,7 @@ Dwarf exposes a set of public javascript api through various objects. Those, can
 	- [enumerateJavaMethods](#enumerateJavaMethods)
 	- [findExport](#findExport)
 	- [getAddressTs](#getAddressTs)
+	- [hookAllJavaMethods](#hookAllJavaMethods)
 	- [hookJava](#hookJava)
 	- [hookNative](#hookNative)
 	- [hookOnLoad](#hookOnLoad)
@@ -105,6 +106,13 @@ First one representing the type of the data:
 2: int,
 -1: error.
 Second one is the data
+
+## hookAllJavaMethods
+```javascript
+api.hookAllJavaMethods('com.android.targetClass');
+```
+
+> hook all the java methods of the given class
 
 ## hookJava
 ```javascript
