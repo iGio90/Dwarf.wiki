@@ -46,6 +46,7 @@ Dwarf exposes a set of public javascript api through various objects. Those, can
 		- [tracers](#)
 		- [traceOwnPid](#)
 		- [tracing](#)
+	- [enable](#enable)
 	- [lookupSymbol](#lookupSymbol)
 	- [root](#root)
 - [Interceptor](#Interceptor)
@@ -260,6 +261,13 @@ kernel.available();
 ```
 
 > return a string indicating if the process can speak with dwarf kernel module
+
+## enable
+```javascript
+kernel.enable();
+```
+
+> enable kernel features on dwarf UI if the module is loaded 
 
 ## lookupSymbol
 ```javascript
