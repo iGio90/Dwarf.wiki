@@ -9,16 +9,18 @@ During the debugging session you are free to add hooks on both java and native l
 ## Core features
 
 * UI with modules, ranges, console, registers and java arguments, backtrace
-* telescopic register
+* telescopic registers
 * UI inputs are javascript evaluated with frida and dwarf api
 * javascript console and script injection
 * javascript api to interact with the ui
 * ordered lists of imports, exports and symbols for each module
-* symbols search with wildcards (core frida feature)
+* symbols and bytes search with wildcards (core frida feature)
 * memory and asm views with ability to write bytes, text and instructions (capstone + keystone)
 * android can hook module initialization, iOS still need a solution
-* ability to set condition and javascript logic for each hook
+* ability to set condition and javascript logic for each breakpoint
 * disasm and assembler by capstone/keystone engines
 * JVM explorer
+* java class and method tracing
+* native functions tracing
 * Kernel space syscall tracing with ftrace (require dwarf LKM)
 * and much more...
