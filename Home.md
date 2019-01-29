@@ -8,6 +8,7 @@
 * Keystone engine - assembler
 * Unicorn engine - emulator
 * Dwarf lkm - kernel space
+* adb - android interaction
 * dex2jar and luyten - android decompilation
 
 ## Setup and run ##
