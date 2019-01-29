@@ -10,6 +10,7 @@ During the debugging session you are free to add hooks on both java and native l
 
 * UI with modules, ranges, console, registers and java arguments, backtrace
 * telescopic registers
+* breakpoints and memory watchers for read and write access
 * UI inputs are javascript evaluated with frida and dwarf api
 * javascript console and script injection
 * javascript api to interact with the ui
@@ -22,5 +23,5 @@ During the debugging session you are free to add hooks on both java and native l
 * JVM explorer
 * java class and method tracing
 * native functions tracing
-* Kernel space syscall tracing with ftrace (require dwarf LKM)
+* kernel space syscall tracing with ftrace (require dwarf LKM)
 * and much more...
