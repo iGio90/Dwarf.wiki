@@ -6,7 +6,7 @@ Everything is built to be synced with the target process which run controlled by
 
 ### Start or Step
 
-You can either start and specify and address to stop the emulation or step the code instruction by instruction
+You can either start by specifying an address to stop the emulation or step the code instruction by instruction
 
 ### Control it the way you need
 
